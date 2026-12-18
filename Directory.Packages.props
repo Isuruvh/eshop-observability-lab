@@ -2,14 +2,14 @@
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <TargetFramework>net11.0</TargetFramework>
-    <AspNetVersion>11.0.0</AspNetVersion>
+    <AspNetVersion>11.0.1</AspNetVersion>
     <SystemExtensionVersion>11.0.0</SystemExtensionVersion>
     <EntityFramworkCoreVersion>11.0.0</EntityFramworkCoreVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Ardalis.ApiEndpoints" Version="4.1.0" />
     <PackageVersion Include="Ardalis.GuardClauses" Version="6.0.0" />
-    <PackageVersion Include="Ardalis.Specification.EntityFrameworkCore" Version="9.3.1" />
+    <PackageVersion Include="Ardalis.Specification.EntityFrameworkCore" Version="10.0.0" />
     <PackageVersion Include="Ardalis.Result" Version="10.1.0" />
     <PackageVersion Include="Ardalis.Specification" Version="10.0.0" />
     <PackageVersion Include="Ardalis.ListStartupServices" Version="1.1.4" />
